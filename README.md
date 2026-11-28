@@ -50,14 +50,6 @@ release.
 - Broadcast counter is per beacon, counts Starts (not packets), and
   resets on reboot.
 
-## Caveats
-
-- The two entries marked "unconfirmed" come from notes in the source
-  sheet and may not be true location beacons.
-- Hardware differs from the Flipper's nRF52840 (different radio and
-  address behavior), so confirm a droid actually reacts before relying
-  on it.
-
 ## Desktop simulator
 
 Run the app in a window on your PC (Linux/macOS, needs SDL2 dev headers,
